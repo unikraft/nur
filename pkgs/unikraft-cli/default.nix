@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "18nrjvdrafknjwbyxc8xjhkh1vgh2bwk5lab2h6zsh024isx854s";
-    aarch64-linux = "0zpr3bh3lxknpaswvxig2jpxpd6x0i67d39jhda2p5x5036r6nhl";
-    x86_64-darwin = "15cmq662wlcvsl087inr74wxsx3ckbh1l2rmgxaby9d4rljwj8s1";
-    aarch64-darwin = "1hg1sg053qfyvq68dgs2qws1sb4zwdzj63y1f2ff4dwyn63x94a6";
+    x86_64-linux = "0pnq1z4k78wlfdjfnd8rkw9cryd5cmx9fslzfnjys5l9qqvgifg7";
+    aarch64-linux = "1wb5pcm3j3by6a4gjzr3r3si5r5r2shnmhj6nnfdvrs043fv034g";
+    x86_64-darwin = "0jyf44mfrrgnpahh64cc4ikxd9bzrikzpj1sf60085wbmha5s30f";
+    aarch64-darwin = "15r61lxfv78fj2y1s8kcpj6hk5h0hynlfa6gpya33zy8fp3na8lp";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.0/unikraft-cli_0.9.0_linux_amd64.tar.gz";
-    aarch64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.0/unikraft-cli_0.9.0_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.0/unikraft-cli_0.9.0_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.0/unikraft-cli_0.9.0_darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.1/unikraft-cli_0.9.1_linux_amd64.tar.gz";
+    aarch64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.1/unikraft-cli_0.9.1_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.1/unikraft-cli_0.9.1_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.1/unikraft-cli_0.9.1_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "unikraft-cli";
-  version = "0.9.0";
+  version = "0.9.1";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
