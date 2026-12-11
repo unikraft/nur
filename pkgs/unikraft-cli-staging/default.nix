@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "1gmj1i3n485h9j29vgarih2grnqb0nngpjp68cmyscinw273xax4";
-    aarch64-linux = "1cm89kj6pp6bn85jjr4kq4mqi1k8snmhd2w3ah3wn7izwxgsl7da";
-    x86_64-darwin = "10891czhya2wznsga9hgyqa0s614x02nrig49raqh2rsibz3ff7z";
-    aarch64-darwin = "1g01dbglk2q5jmq79c8iwpvphynll25shd84f82z4fsqzxd8cziq";
+    x86_64-linux = "1wa912lfz66drawmac9f3chmmgafblq5l209wzd2s1nizjv2py7g";
+    aarch64-linux = "169i82d867gw2zaq195768snk6axw6c7k5bc7xa7hszw1vh6n7ch";
+    x86_64-darwin = "1h924p3fdp09i20vwp8ll8rqchwby1arkza4511f5x6sd86r6imk";
+    aarch64-darwin = "0vivh3rbdmrq64qzwfri0zyxmn0hs8jixlks0vsww4fpf47hwvyl";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.5/unikraft-cli_0.9.2-staging.5_linux_amd64.tar.gz";
-    aarch64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.5/unikraft-cli_0.9.2-staging.5_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.5/unikraft-cli_0.9.2-staging.5_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.5/unikraft-cli_0.9.2-staging.5_darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.6/unikraft-cli_0.9.2-staging.6_linux_amd64.tar.gz";
+    aarch64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.6/unikraft-cli_0.9.2-staging.6_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.6/unikraft-cli_0.9.2-staging.6_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.6/unikraft-cli_0.9.2-staging.6_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "unikraft-cli-staging";
-  version = "0.9.2-staging.5";
+  version = "0.9.2-staging.6";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
