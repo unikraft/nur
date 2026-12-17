@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "1a3249d2a729fp6dczyp3llfc472v5drfnymyfdmd4hw6s9yccnc";
-    aarch64-linux = "0f6bm4587mhzwl8g7d6r00swvx996vk5k0ryiiq3nz8ppjbnrjin";
-    x86_64-darwin = "00zgzfxhh8gwghcspp2766n42h8rb373klshvf3n5w0fyvf9ry40";
-    aarch64-darwin = "0l08y254fmshmkwfgnkcpd2zi0qq5y4hilhbhg7kvgq1y2w9r9zx";
+    x86_64-linux = "19j2f58i6nipaw91w3il7k2ahj5rqmz7wkcqm6r6n7yy2l6axk6h";
+    aarch64-linux = "1n8pk2nw4pq8kk4clm42p6lxk8hypdm55jpbjwm9q461pi544ic0";
+    x86_64-darwin = "0mx8b6hjqsb3gjm0sq090mpyvxkqaq1afidwdan549n040rsshfa";
+    aarch64-darwin = "0gl0r26qgh8b2dk1n32335jgjfnby12ay7pay3vz3i78rbj8q7b1";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.17/unikraft-cli_0.9.2-staging.17_linux_amd64.tar.gz";
-    aarch64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.17/unikraft-cli_0.9.2-staging.17_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.17/unikraft-cli_0.9.2-staging.17_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.17/unikraft-cli_0.9.2-staging.17_darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.18/unikraft-cli_0.9.2-staging.18_linux_amd64.tar.gz";
+    aarch64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.18/unikraft-cli_0.9.2-staging.18_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.18/unikraft-cli_0.9.2-staging.18_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.9.2-staging.18/unikraft-cli_0.9.2-staging.18_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "unikraft-cli-staging";
-  version = "0.9.2-staging.17";
+  version = "0.9.2-staging.18";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
