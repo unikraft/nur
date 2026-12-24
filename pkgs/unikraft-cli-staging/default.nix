@@ -9,22 +9,22 @@
 let
   inherit (stdenvNoCC.hostPlatform) system;
   shaMap = {
-    x86_64-linux = "1m5sr828mgyry4577v68w0cbhz2vy15mzj554w5arynvrayjmnll";
-    aarch64-linux = "161mipmkacwm7k1m4p0ad3pj16ms7116kg3d24mq1fdrq3skr4bj";
-    x86_64-darwin = "169dgawcgl6p36ck120bj472hc3vhcajpp7krgp40bfycjksbc3z";
-    aarch64-darwin = "15r3sm0949k9902ayj8sscjcdks27vjrnqhacbx6brccarapj7fw";
+    x86_64-linux = "1vcmh5ddh0jxx1ivjvqh3q5xvvdyhbkydqks18v1j5qpqnrhj59h";
+    aarch64-linux = "04bffrbgx9m8qgvdpsxisshbinsz8rj5vgsy5v32plcv9gfd4lwk";
+    x86_64-darwin = "01q8lknw3wg778zym6g3ch0lhhh98b9yrhjhsp3irxbbjnyiw0n4";
+    aarch64-darwin = "0d72rn6qhypp32l8lnykcrc01qamcp452c278x0zid8b7jsj38wh";
   };
 
   urlMap = {
-    x86_64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.10/unikraft-cli_0.10.0-staging.10_linux_amd64.tar.gz";
-    aarch64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.10/unikraft-cli_0.10.0-staging.10_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.10/unikraft-cli_0.10.0-staging.10_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.10/unikraft-cli_0.10.0-staging.10_darwin_arm64.tar.gz";
+    x86_64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.11/unikraft-cli_0.10.0-staging.11_linux_amd64.tar.gz";
+    aarch64-linux = "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.11/unikraft-cli_0.10.0-staging.11_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.11/unikraft-cli_0.10.0-staging.11_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/unikraft-cloud/cli/releases/download/v0.10.0-staging.11/unikraft-cli_0.10.0-staging.11_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "unikraft-cli-staging";
-  version = "0.10.0-staging.10";
+  version = "0.10.0-staging.11";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
